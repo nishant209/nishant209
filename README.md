@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nishant Kumar 👋
 
-<!--
-**nishant209/nishant209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BE CSE '24** | Aspiring **Embedded Systems, VLSI & Edge AI** Engineer  
+Targeting **C-DAC ACTS Pune (PGCP Feb 2027)** & **Master's in Taiwan (Fall 2027)**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Technical Stack
+- **Languages:** C, C++, Python
+- **Core Fundamentals:** Digital Electronics, Computer Architecture, Data Structures
+- **Focus Areas:** Embedded Systems, Firmware, VLSI Design, Edge AI
+
+### 🎯 Current Roadmap
+- [x] BE in Computer Science & Engineering — Chandigarh University (2020–2024)
+- [ ] C-DAC C-CAT Exam (Jan 2027) & PGCP in Embedded Systems / VLSI
+- [ ] Bare-metal C drivers, RTL simulations & Edge AI inference benchmarks
+- [ ] Master's in Computer Science / Semiconductor Track — Taiwan (Fall 2027)
+
+### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/nishantkumar-cse](https://www.linkedin.com/in/nishantkumar-cse)
+- **Portfolio:** *(Coming soon)*
